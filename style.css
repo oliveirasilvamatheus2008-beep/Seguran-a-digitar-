@@ -1,4 +1,9 @@
-button:disabled {
+#barra {
+    width: 200px;
+    height: 15px;
+    border-radius: 10px;
+    margin-top: 10px;
+}button:disabled {
     background-color: gray;
     cursor: not-allowed;
 }
