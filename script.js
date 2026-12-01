@@ -1,4 +1,8 @@
-function verificarTamanho() {
+const simbolos = "@#$%&*!";
+
+if (document.getElementById("simbolos").checked) {
+    caracteres += simbolos;
+}function verificarTamanho() {
     const botao = document.getElementById("gerarSenha");
 
     if (tamanhoSenha < 6) {
