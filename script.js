@@ -1,4 +1,10 @@
-function classificar() {
+function copiarSenha() {
+    const senha = document.getElementById("senha").value;
+
+    navigator.clipboard.writeText(senha);
+
+    alert("Senha copiada com sucesso!");
+}function classificar() {
     let idade = Number(document.getElementById("idade").value);
     let resultado = document.getElementById("resultado");
     let barra = document.getElementById("barra");
