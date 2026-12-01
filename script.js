@@ -17,3 +17,16 @@ function diminuiTamanho() {
     tamanhoSenha--;
     verificarTamanho();
 }
+const letrasMaiusculas = "ABCDEFGHIJKLMNOPQRSTUVWXYZ";
+const letrasMinusculas = "abcdefghijklmnopqrstuvwxyz";
+
+const letras = letrasMaiusculas + letrasMinusculas;
+
+let senha = "";
+
+for (let i = 0; i < tamanhoSenha; i++) {
+    const numeroAleatorio = Math.floor(Math.random() * letras.length);
+    senha += letras[numeroAleatorio];
+}
+
+document.getElementById("senha").value = senha;
