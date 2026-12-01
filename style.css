@@ -1,4 +1,12 @@
-button {
+button:disabled {
+    background-color: gray;
+    cursor: not-allowed;
+}
+
+button:enabled {
+    background-color: green;
+    color: white;
+}button {
     background-color: #6c63ff;
     color: white;
     border: none;
